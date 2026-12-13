@@ -1,16 +1,28 @@
-## Hi there 👋
+### Tina Aslani
 
-<!--
-**tina-aslani/tina-aslani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Biomedical engineer. Decoding brain signals with machine learning.
 
-Here are some ideas to get you started:
+```python
+class TinaAslani:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    # --- background --------------------------------------
+    degree    = "MSc + BSc Biomedical Engineering"
+    research  = "Brain mapping lab, 2016-2022: EEG/BCI analysis"
+    industry  = "Neurotechnology, 2023-2024: BCI & neurorehab systems"
+
+    # --- what I work on ----------------------------------
+    focus     = ["EEG", "brain-computer interfaces", "neurofeedback",
+                 "AI in health"]
+    signals   = ["EEG", "ECG", "EMG", "fNIRS"]
+
+    # --- stack -------------------------------------------
+    python    = ["MNE", "scikit-learn", "NumPy", "TensorFlow"]
+    matlab    = ["EEGLAB", "ERPLAB", "Signal Processing Toolbox"]
+    other     = ["Unity (BCI & rehab games)", "Git"]
+
+    # --- now ---------------------------------------------
+    building  = "EEG mental-state decoder + neurofeedback loop"
+    next_step = "PhD in neurotechnology"
+```
+
+[LinkedIn](https://www.linkedin.com/in/aslanitina/)
